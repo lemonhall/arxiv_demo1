@@ -269,3 +269,6 @@ python arxiv_server.py
 
 建议在文档中提供标准化测试用例，推荐使用 @modelcontextprotocol/inspector 工具包进行协议兼容性验证，该工具可检查服务响应格式是否符合 MCP 协议的 JSON Schema 规范56。对于需要持久化运行的服务，应提供 systemd 或 launchd 的守护进程配置文件模板9。
 
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
